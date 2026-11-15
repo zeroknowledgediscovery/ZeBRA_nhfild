@@ -2,7 +2,7 @@ version: 1
 type: dir
 uri: gs://git-zeroknowledgediscovery-zebra-nhfild/ILD_survival_analysis
 manifest_uri: gs://git-zeroknowledgediscovery-zebra-nhfild/ILD_survival_analysis.__manifest__.tsv
-manifest_sha256: 6d618edf3d13bd16a371d1eb7847cec1eb24dcecbe8e197abb4138ef32737e30
-file_count: 969
-total_bytes: 5202196729
+manifest_sha256: 508afdf0bbc31188a80b37bf958e7870c5aef2bb0dfce22dab8f2ae662fb74cb
+file_count: 1087
+total_bytes: 5294861707
 source_repo_relpath: ILD_survival_analysis
