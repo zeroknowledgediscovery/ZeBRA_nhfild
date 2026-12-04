@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zebra-open"
+version = "0.1.0"
+description = "Research-grade reference implementation of a ZeBRA-style retrospective risk modeling framework."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+authors = [{name = "Ishanu Chattopadhyay"}]
+dependencies = [
+  "numpy",
+  "pandas",
+  "scikit-learn",
+  "joblib",
+  "matplotlib",
+  "lightgbm; platform_system != 'Emscripten'"
+]
+
+[project.scripts]
+zebra-generate = "zebra_open.cli:main_generate"
+zebra-cohort   = "zebra_open.cli:main_cohort"
+zebra-train    = "zebra_open.cli:main_train"
+zebra-score    = "zebra_open.cli:main_score"
+zebra-eval     = "zebra_open.cli:main_eval"
+
+
+
+[tool.setuptools.packages.find]
+include = ["zebra_open*"]
+
+[tool.setuptools.package-data]
+zebra_open = ["examples/*.ipynb", "examples/*.md"]
